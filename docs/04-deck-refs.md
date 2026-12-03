@@ -325,4 +325,4 @@ explorer $HOME\.claude\skills
 | 레퍼가 너무 많아 느림 | `품질 3 이하 레퍼 목록 보여줘` → 지우거나 `제외` 표시 |
 | 규칙끼리 충돌 | `rules.md 읽고 충돌하는 규칙 정리해줘` |
 
-**➡️ 처음으로 → [README](../README.md)**
+**➡️ 다음 → [부록: 있으면 좋은 스킬·플러그인](05-recommended-skills.md)** · [README](../README.md)
