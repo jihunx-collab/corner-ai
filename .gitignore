@@ -1,0 +1,26 @@
+# 학회·딜 자료는 절대 GitHub 에 올리지 않는다
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
+
+# 오피스·PDF 파일은 어디에 있든 커밋 금지
+*.pptx
+*.ppt
+*.xlsx
+*.xls
+*.docx
+*.doc
+*.pdf
+*.hwp
+*.hwpx
+
+# 키·개인 설정
+.env
+*.key
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
