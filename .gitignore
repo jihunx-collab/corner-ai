@@ -24,3 +24,12 @@ output/*
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# 스타터 스킬에 실수로 넣은 레퍼·양식·프로젝트 기록 차단
+starter/deck-ref/refs/*/*
+!starter/deck-ref/refs/*/.gitkeep
+starter/deck-ref/templates/*
+!starter/deck-ref/templates/.gitkeep
+starter/deck-ref/references/examples/*
+!starter/deck-ref/references/examples/.gitkeep
+starter/deck-ref/projects/*/

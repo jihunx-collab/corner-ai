@@ -249,7 +249,7 @@ winget install --id TheDocumentFoundation.LibreOffice -e --source winget
 **⚠️ PowerShell 을 껐다 켠 뒤**, 장표용 파이썬 패키지를 설치합니다.
 
 ```powershell
-python -m pip install python-pptx openpyxl pandas pillow lxml defusedxml
+python -m pip install python-pptx openpyxl pandas pillow lxml defusedxml pymupdf
 ```
 
 **▶ 이렇게 나오면 성공**
